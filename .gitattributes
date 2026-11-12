@@ -1,2 +1,7 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Wrapper scripts must keep their native line endings to run
+gradlew text eol=lf
+*.bat text eol=crlf
+*.jar binary
